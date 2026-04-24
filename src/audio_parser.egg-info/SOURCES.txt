@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/audio_parser/__init__.py
+src/audio_parser/__main__.py
+src/audio_parser/chunker.py
+src/audio_parser/cli.py
+src/audio_parser.egg-info/PKG-INFO
+src/audio_parser.egg-info/SOURCES.txt
+src/audio_parser.egg-info/dependency_links.txt
+src/audio_parser.egg-info/entry_points.txt
+src/audio_parser.egg-info/requires.txt
+src/audio_parser.egg-info/top_level.txt
+tests/test_chunker.py
+tests/test_cli.py

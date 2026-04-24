@@ -1,0 +1,1 @@
+# No Python runtime dependencies — ffmpeg must be installed as a system package.

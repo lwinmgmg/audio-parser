@@ -1,0 +1,2 @@
+[console_scripts]
+audio-parser = audio_parser.cli:main
